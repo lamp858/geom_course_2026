@@ -1,0 +1,9 @@
+pressure_matrix shape: (13, 2)
+pressure_cube shape: (2, 13, 2)
+
+Статистика:
+           column  min    max       mean
+     pressure_mpa 9.42  12.00  10.750000
+         radius_m 5.00 500.00 150.714286
+      thickness_m 2.00   7.00   4.500000
+porosity_fraction 0.15   0.24   0.195000
